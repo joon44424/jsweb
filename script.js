@@ -29,19 +29,12 @@
   });
 })();
 
-// Open / closed badge (open Thu–Mon 09:00–17:00, Bangkok time)
+// Open days badge (static: open Thu–Mon, closed Tue–Wed)
 (function openBadge() {
   const el = document.getElementById("openBadge");
   if (!el) return;
-  const now = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Bangkok" }));
-  const day = now.getDay(); // 0 Sun … 6 Sat
-  const mins = now.getHours() * 60 + now.getMinutes();
-  const openDay = ![2, 3].includes(day); // closed Tue, Wed
-  const isOpen = openDay && mins >= 540 && mins < 1020;
-  el.innerHTML = '<span class="dot"></span>' + (isOpen
-    ? "ตอนนี้ร้านเปิดอยู่ · มาเลย!"
-    : openDay && mins < 540 ? "วันนี้เปิด 9 โมงนะ" : "ตอนนี้ร้านปิด · เปิด พฤหัส–จันทร์");
-  el.classList.toggle("is-closed", !isOpen);
+  el.innerHTML = '<span class="dot"></span>เปิด พฤหัส–จันทร์ · หยุด อังคาร–พุธ';
+  el.classList.remove("is-closed");
 })();
 
 const yearEl = document.getElementById("year");
