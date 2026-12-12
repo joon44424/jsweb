@@ -3,7 +3,7 @@
   const toggle = document.querySelector(".menu-toggle");
   const menu = document.getElementById("main-menu");
   if (!toggle || !menu) return;
-  const narrow = window.matchMedia("(max-width: 1000px)");
+  const narrow = window.matchMedia("(max-width: 1240px)");
   const setOpen = (open) => toggle.setAttribute("aria-expanded", String(open));
   const isOpen = () => toggle.getAttribute("aria-expanded") === "true";
 
@@ -44,7 +44,8 @@
   el.classList.toggle("is-closed", !isOpen);
 })();
 
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // Reveal on scroll
 const revealables = document.querySelectorAll(".section-head, .card, .group, .visit-card, .study-intro, .topics");
@@ -59,7 +60,7 @@ revealables.forEach((el) => io.observe(el));
 // Draggable fridge magnets (mouse + touch)
 const board = document.getElementById("fridgeBoard");
 let zTop = 10;
-board.querySelectorAll(".magnet").forEach((m) => {
+if (board) board.querySelectorAll(".magnet").forEach((m) => {
   m.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
     e.preventDefault();
