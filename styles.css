@@ -547,7 +547,7 @@ button { -webkit-appearance: none; appearance: none; font: inherit; color: inher
 .reveal.in, .reveal:focus-within { opacity: 1; translate: 0 0; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 1000px) {
+@media (max-width: 1240px) {
   .nav {
     display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px;
     padding-block: 8px;
