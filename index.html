@@ -12,6 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=Anuphan:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261203n">
+  <!-- ปีใหม่: ธีมปีใหม่ -->
+  <link rel="stylesheet" href="newyear.css?v=20261212a">
 </head>
 <body>
 
@@ -38,11 +40,16 @@
     <a class="btn btn-small" href="https://line.me/R/ti/p/@joonstudio" target="_blank" rel="noopener">จองผ่าน LINE</a>
   </header>
 
+  <!-- ปีใหม่: ธงราว -->
+  <div class="ny-garland" aria-hidden="true"><ul><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul></div>
+
   <main id="top" tabindex="-1">
 
     <!-- HERO -->
     <section class="hero">
       <div class="hero-text">
+        <!-- ปีใหม่: ป้ายสวัสดีปีใหม่ (กดเพื่อโปรยกระดาษอีกรอบ) -->
+        <div><button type="button" class="ny-hello" id="nyHello" title="กดเพื่อโปรยพลุกระดาษ">🎉 สวัสดีปีใหม่ <span class="ny-year">2570</span> Happy New Year <span class="ny-year">2027</span></button></div>
         <p class="open-badge" id="openBadge">Joon Studio · นครปฐม</p>
         <h1>มาเลอะดิน<br><span class="nowrap"><span class="squiggle">เล่นสี</span> กันเถอะ!</span></h1>
         <p class="lead">สตูดิโอปั้นดินและเพ้นท์เซรามิกที่ใครก็มาได้ จะเป็นพ่อแม่ลูก มาเดี่ยว มาคู่ หรือยกทีมบริษัทมาทั้งแก๊ง ไม่ต้องมีพื้นฐาน มีแค่มือกับความสนุกก็พอ ปั้นดินไปเพลิน ๆ ช่วยปรับสมดุลทั้งกายและใจ</p>
@@ -56,14 +63,19 @@
         <img class="hero-logo" src="images/logo.png" alt="โลโก้ Joon Studio Ceramic Workshop ล้อมรอบด้วยลายเส้นอุปกรณ์ปั้นดิน ถ้วย แมว และนก" width="904" height="904">
         <span class="sticker s-orange">Heart<br>made!</span>
         <span class="sticker s-blue">ทุกวัย<br>All ages</span>
+        <!-- ปีใหม่: สติกเกอร์และดาว -->
+        <span class="sticker s-ny">Happy<br>2027!</span>
+        <span class="ny-star st1" aria-hidden="true"></span>
+        <span class="ny-star st2" aria-hidden="true"></span>
+        <span class="ny-star st3" aria-hidden="true"></span>
       </div>
     </section>
 
     <!-- MARQUEE -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>ศึกษาดูงาน ✦ ปั้นดิน ✦ Pottery ✦ เพ้นท์เซรามิก ✦ Tote Bag ✦ ร้อยลูกปัด ✦ แม็กเน็ตติดตู้เย็น ✦ Canvas ✦ ดูดวงวันอาทิตย์ ✦ </span>
-        <span>ศึกษาดูงาน ✦ ปั้นดิน ✦ Pottery ✦ เพ้นท์เซรามิก ✦ Tote Bag ✦ ร้อยลูกปัด ✦ แม็กเน็ตติดตู้เย็น ✦ Canvas ✦ ดูดวงวันอาทิตย์ ✦ </span>
+        <span>🎆 สวัสดีปีใหม่ 2570 ✦ Happy New Year 2027 ✦ ศึกษาดูงาน ✦ ปั้นดิน ✦ Pottery ✦ เพ้นท์เซรามิก ✦ Tote Bag ✦ ร้อยลูกปัด ✦ แม็กเน็ตติดตู้เย็น ✦ Canvas ✦ ดูดวงวันอาทิตย์ ✦ </span>
+        <span>🎆 สวัสดีปีใหม่ 2570 ✦ Happy New Year 2027 ✦ ศึกษาดูงาน ✦ ปั้นดิน ✦ Pottery ✦ เพ้นท์เซรามิก ✦ Tote Bag ✦ ร้อยลูกปัด ✦ แม็กเน็ตติดตู้เย็น ✦ Canvas ✦ ดูดวงวันอาทิตย์ ✦ </span>
       </div>
     </div>
 
@@ -437,11 +449,15 @@
   </main>
 
   <footer class="footer">
+    <!-- ปีใหม่: คำอวยพร -->
+    <p class="ny-footer-wish">🎊 ขอให้ปี 2027 เป็นปีที่สนุก สุขใจ และได้ปั้นสิ่งดี ๆ ด้วยมือตัวเอง 🎊</p>
     <p class="footer-links"><a href="https://www.facebook.com/share/1CRRXLqWcg/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/joonstudio.ceramic/" target="_blank" rel="noopener">Instagram</a> · <a href="https://line.me/R/ti/p/@joonstudio" target="_blank" rel="noopener">LINE</a> · <a href="https://maps.app.goo.gl/86gqPS6Y4cHz9wvD8" target="_blank" rel="noopener">แผนที่</a></p>
     <p>© <span id="year"></span> Joon Studio · We are ceramics &amp; craft studio · We serve happiness for you 🤎</p>
   </footer>
 
   <script src="script.js?v=20261203c"></script>
   <script src="game.js?v=20261203a"></script>
+  <!-- ปีใหม่: พลุกระดาษ -->
+  <script src="newyear.js?v=20261212a"></script>
 </body>
 </html>
