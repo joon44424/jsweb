@@ -86,7 +86,7 @@ a { color: inherit; text-underline-offset: .18em; }
   background: var(--ink); color: var(--cream);
   padding: 0 12px; border-radius: 14px 18px 12px 20px;
 }
-.nav-wordmark { display: block; height: 38px; width: auto; }
+.nav-wordmark { display: block; height: 44px; width: auto; }
 .nav-sub { font-family: var(--font-display); font-weight: 600; font-size: 18px; }
 .menu-toggle { display: none; }
 .nav-links { display: flex; gap: 20px; }
@@ -591,7 +591,7 @@ button { -webkit-appearance: none; appearance: none; font: inherit; color: inher
 }
 @media (max-width: 640px) {
   body { font-size: 16px; }
-  .nav-wordmark { height: 30px; }
+  .nav-wordmark { height: 36px; }
   .nav-blob { font-size: 20px; padding-inline: 8px; }
   .nav-sub { font-size: 15px; }
   .class-booking { margin-top: 24px; }
